@@ -3,7 +3,7 @@
 
 <h2 align="center">🚀 AttackNetZero – DDoS, Dos Detection & Analysis System </h2>
 
-## 📌 Project Overview
+## Project Overview
 **AttackNetZero** is an academic **cybersecurity and ethical hacking project** developed using **Python + Django** for real-time **DoS/DDoS attack detection, mitigation, and traffic analysis**.  
 
 This system integrates:
